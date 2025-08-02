@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Male Fashion - Fall Winter Collections 2030</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* Custom scrollbar for carousel dots */
+  .carousel::-webkit-scrollbar {
+    display: none;
+  }
+  .carousel {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+</style>
+</head>
+<body class="bg-white font-sans text-gray-900">
+
+<header class="bg-white shadow-md sticky top-0 z-50">
+  <nav class="container mx-auto flex items-center justify-between px-6 py-4">
+    <a href="#" class="text-xl font-bold text-black">Male fashion.</a>
+    <ul class="hidden md:flex space-x-8 text-gray-700 font-medium text-sm">
+      <li><a href="#" class="hover:text-black transition">Home</a></li>
+      <li><a href="#" class="hover:text-black transition">Store</a></li>
+      <li><a href="#" class="hover:text-black transition">Pages</a></li>
+      <li><a href="#" class="hover:text-black transition">Blog</a></li>
+      <li><a href="#" class="hover:text-black transition">Contacts</a></li>
+    </ul>
+    <div class="hidden md:flex items-center space-x-5 text-gray-600">
+      <button aria-label="Search" class="hover:text-black transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+      </button>
+      <button aria-label="User Account" class="hover:text-black transition">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9 9 0 0112 15a9 9 0 016.879 2.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+      </button>
+      <button aria-label="Shopping Cart" class="hover:text-black transition relative">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l3-8H6.4M7 13l-1.2 6m0 0a1 1 0 001 1h12a1 1 0 001-1m-14-6h14" />
+        </svg>
+        <span class="absolute -top-1 -right-1 bg-black text-white text-xs rounded-full w-4 h-4 flex items-center justify-center font-semibold">2</span>
+      </button>
+    </div>
+    <button id="menu-btn" class="md:hidden focus:outline-none" aria-label="Toggle menu">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" >
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/>
+      </svg>
+    </button>
+  </nav>
+  <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+    <ul class="flex flex-col space-y-3 p-4 text-gray-700 font-medium text-base">
+      <li><a href="#" class="block hover:text-black transition">Home</a></li>
+      <li><a href="#" class="block hover:text-black transition">Store</a></li>
+      <li><a href="#" class="block hover:text-black transition">Pages</a></li>
+      <li><a href="#" class="block hover:text-black transition">Blog</a></li>
+      <li><a href="#" class="block hover:text-black transition">Contacts</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="relative overflow-hidden">
+  <section class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between px-6 py-16 md:py-28">
+    <div class="max-w-xl text-left md:text-left">
+      <p class="text-xs uppercase font-semibold text-gray-400 tracking-widest mb-3">FUTURE COLLECTION</p>
+      <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-6 max-w-md">
+        Fall - Winter <br />Collections 2030
+      </h1>
+      <p class="text-gray-600 mb-8 max-w-md">
+        A specialized and contemporary men's fashion brand, built with an uncompromising commitment to quality and style.
+      </p>
+      <button id="shop-now" class="bg-black text-white uppercase text-xs tracking-wide font-semibold rounded px-8 py-3 hover:bg-gray-900 transition focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-1">
+        Shop Now
+      </button>
+      <div class="flex items-center space-x-4 mt-12 text-gray-400 text-sm">
+        <button class="carousel-arrow" id="prev" aria-label="Previous collection">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+        <div class="flex space-x-3" id="carousel-dots" aria-label="Carousel navigation">
+          <button aria-label="Slide 1" class="w-2 h-2 rounded-full bg-black"></button>
+          <button aria-label="Slide 2" class="w-2 h-2 rounded-full bg-gray-300 hover:bg-gray-500"></button>
+          <button aria-label="Slide 3" class="w-2 h-2 rounded-full bg-gray-300 hover:bg-gray-500"></button>
+        </div>
+        <button class="carousel-arrow" id="next" aria-label="Next collection">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="w-full max-w-lg mt-10 md:mt-0 relative">
+      <div class="aspect-w-4 aspect-h-5 rounded-xl overflow-hidden shadow-lg">
+        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4ba913bf-75f2-40d8-ae49-68752bdd40bc.png" 
+             alt="Stylish man wearing a fitted brown turtleneck sweater sitting on a modern chair with soft beige background for a fashion collection" 
+             class="w-full h-full object-cover object-center" onerror="this.style.display='none'"/>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-white border-t border-gray-200 py-8">
+  <div class="container mx-auto px-6 text-center text-gray-500 text-sm select-none">
+    Male Fashion © 2030. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+
+  // Carousel navigation buttons and dots - simulate multiple slides
+  const dots = document.querySelectorAll('#carousel-dots button');
+  const prevBtn = document.getElementById('prev');
+  const nextBtn = document.getElementById('next');
+  let currentIndex = 0;
+  const totalSlides = dots.length;
+
+  function updateCarousel(index) {
+    dots.forEach((dot,i) => {
+      if(i === index){
+        dot.classList.add('bg-black');
+        dot.classList.remove('bg-gray-300');
+      } else {
+        dot.classList.remove('bg-black');
+        dot.classList.add('bg-gray-300');
+      }
+    });
+  }
+
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+    updateCarousel(currentIndex);
+  });
+
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % totalSlides;
+    updateCarousel(currentIndex);
+  });
+
+  dots.forEach((dot, idx) => {
+    dot.addEventListener('click', () => {
+      currentIndex = idx;
+      updateCarousel(currentIndex);
+    });
+  });
+</script>
+</body>
+</html>
+
